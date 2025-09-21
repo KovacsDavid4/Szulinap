@@ -394,7 +394,29 @@ for (let i = 0; i < opts.strings.length; ++i) {
     hh = h / 2;
 
     ctx.font = opts.charSize + "px Verdana";
+let btn = document.createElement("button");
+btn.innerText = "▶";
+btn.style.position = "absolute";
+btn.style.top = "20px";
+btn.style.left = "20px";
+btn.style.padding = "10px 20px";
+btn.style.fontSize = "18px";
+btn.style.borderRadius = "10px";
+btn.style.border = "none";
+btn.style.cursor = "pointer";
+btn.style.background = "#ff69b4";
+btn.style.color = "white";
+
+document.body.appendChild(btn);
+
+btn.addEventListener("click", () => {
+  let audio = new Audio("B.I (비아이) X Soulja Boy 'BTBT' (Feat. DeVita) Official MV (Performance Ver.).mp3"); 
+  audio.loop = true;
+  audio.play();
+  btn.remove(); 
 });
+});
+
 
 
 
